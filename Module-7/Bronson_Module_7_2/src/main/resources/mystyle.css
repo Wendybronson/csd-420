@@ -1,0 +1,25 @@
+/*
+ * Wendy Bronson
+ * File: mystyle.css
+ * Course: CSD 420 Advanced Java Programming
+ * Assignment: Module 7.2
+ * November 29, 2026
+ *
+ * Purpose: 
+ * Provides styles for the circles in CircleCSSDemo.
+ * The circle class gives each circle a white fill and black outline.
+ * The redCircle and greenCircle IDs set the fill colors for two circles.
+ */
+
+.circle {
+    -fx-fill: white;
+    -fx-stroke: black;
+}
+
+#redCircle {
+    -fx-fill: red;
+}
+
+#greenCircle {
+    -fx-fill: green;
+}

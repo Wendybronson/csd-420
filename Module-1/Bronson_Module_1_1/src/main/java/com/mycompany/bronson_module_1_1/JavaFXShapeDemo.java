@@ -1,11 +1,11 @@
 /*
  * Wendy Bronson
- * October 22, 2026
- * CSD 420 - Module 1.1 Discussion
+ * November 29, 2026
+ * CSD 420 - Module 7.2 Discussion
  * JavaFX Circle/Arc and Color
  */
 
-package com.mycompany.bronson_module_1_1;
+package com.mycompany.bronson_module_7_2;
 
 import javafx.application.Application;
 import javafx.scene.Scene;
