@@ -4,7 +4,12 @@
  * Module 8.2 Programming Assignment
  * November 29, 2026
  * Displays random letters, digits, and symbols in a text area.
- * Three separate threads each generate 10,000 characters.
+ *
+ * <p>Three separate threads generate 10,000 characters each. Each character
+ * is added to the text area as it is generated.</p>
+ *
+ * <p>Attribution: Uses multithreading and Swing concepts from the Module 8
+ * reading and examples. </p>
  */
 package com.mycompany.bronson_module_8_2;
 
@@ -24,6 +29,10 @@ public class BronsonThreeThreads extends JFrame {
     private final JLabel statusLabel =
             new JLabel("Generating characters...");
     private final AtomicInteger completedThreads = new AtomicInteger(0);
+    
+     /**
+     * Creates the application window and prepares the text area.
+     */
 
     public BronsonThreeThreads() {
         setTitle("Three Threads Character Display");
